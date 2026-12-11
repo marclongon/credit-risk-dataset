@@ -16,6 +16,7 @@ models/*.h5
 
 # Personal files
 old/
+erebor_financial_group/
 *.pdf
 notes.txt
 
