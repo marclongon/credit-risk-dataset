@@ -31,13 +31,13 @@ Key business questions addressed:
 *High-level portfolio indicators and performance monitoring.*
 ![Portfolio Overview](overview.png)
 
-### Credit Risk Analysis
-*Risk segmentation, default patterns, and borrower risk assessment.*
-![Credit Risk Analysis](risk.png)
-
 ### Loan Pricing Analysis
 *Pricing breakdown, interest rates, and funding cost alignment.*
 ![Loan Pricing Analysis](pricing.png)
+
+### Credit Risk Analysis
+*Risk segmentation, default patterns, and borrower risk assessment.*
+![Credit Risk Analysis](risk.png)
 
 ## Loan Pricing Framework
 The pricing analysis explores the relationship between credit risk, funding costs, and lending rates.
@@ -48,11 +48,11 @@ The conceptual framework considers:
 - Operating Costs
 - Target Contribution Margin
 
-A simplified pricing framework can be expressed as:
-	(+) Funding Cost 
-	(+) Expected Credit Loss (ECL) 
-	(+) Margin
-	(=) Interest Rate
+A simplified pricing framework can be expressed as: <br>
+	(+) Funding Cost <br>
+	(+) Expected Credit Loss (ECL) <br>
+	(+) Margin <br>
+	(=) Interest Rate <br>
 
 ## Dataset
 The project uses the Credit Risk dataset available on Kaggle:
@@ -90,7 +90,7 @@ Erebor Financial Group is a fictional financial institution created for educatio
 The analysis is based on a public dataset and illustrative pricing assumptions. The results do not represent actual financial institution performance, validated production credit models, or investment recommendations.
 
 ## Author
-**Marcus Vinícius Longon Sobral**
+**Marcus Vinícius Longon Sobral** <br>
 Senior Business & Data Analytics Professional | Financial Services | FP&A | Business Intelligence
 
 - LinkedIn: [linkedin.com/in/marcuslongon](https://www.linkedin.com/in/marcuslongon/)
