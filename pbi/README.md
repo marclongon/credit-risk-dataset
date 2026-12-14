@@ -56,12 +56,13 @@ A simplified pricing framework can be expressed as: <br>
 
 ## Dataset
 The project uses the Credit Risk dataset available on Kaggle:
-
 [Credit Risk Dataset – Kaggle](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
-
 The dataset contains borrower characteristics, loan information, and historical loan outcomes.
 
-Experimental additions to this dataset:
+Also implemented, for funding cost comparison purposes:
+[Daily Treasury Rates - U.S. Department of the Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=202612)
+
+Data experimental additions to this dataset:
 * **Loan terms:** Randomly generated (considering 1 to 20).
 	* With loan terms was possible to create a pricing model, which gives the possibility to explore efficient ways to improve spread and also quantify funding and interest rates alignment.
 * **Default days:** Randomly generated (considering loan_status == 1 and range 1 to 240).
